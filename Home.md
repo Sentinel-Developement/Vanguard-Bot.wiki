@@ -36,8 +36,8 @@ All code, assets, and configurations are the property of `assassin78476` and **c
 
 ## 📢 Contact & Support
 
-- GitHub Repository: [Vanguard-Bot](https://github.com/assassin78476/Vanguard-Bot)  
-- Issues: [Report an issue](https://github.com/assassin78476/Vanguard-Bot/issues)  
+- GitHub Repository: [Vanguard-Bot](https://github.com/Sentinel-Developement/Vanguard-Bot)  
+- Issues: [Report an issue](https://github.com/Sentinel-Developement/Vanguard-Bot/issues)  
 - Maintainer: `assassin74476` on Discord  
 
 ---
